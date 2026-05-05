@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pomodoro Clock</title>
+  <link rel="stylesheet" href="promorodo.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- TOP -->
+  <div class="top">
+    <div id="time">20:00</div>
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="bottom">
+    <h2 id="mode">Session 1</h2>
+    <hr>
+
+    <div class="settings">
+      <div>
+        <p>session time</p>
+        <span id="session">20 min</span>
+        <div>
+          <button id="sMinus">-</button>
+          <button id="sPlus">+</button>
+        </div>
+      </div>
+
+      <div>
+        <p>break time</p>
+        <span id="break">5 min</span>
+        <div>
+          <button id="bMinus">-</button>
+          <button id="bPlus">+</button>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="controls">
+      <button id="startPause">Start</button>
+      <button id="reset">Reset</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="promodoro.js"></script>
+</body>
+</html>
